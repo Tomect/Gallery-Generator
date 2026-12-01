@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.coverage
+# macOS
+.DS_Store
+# Private media and rendered output
+photos/
+output/
+renders/
+*.jpg
+*.jpeg
+*.png
+*.webp
+*.tif
+*.tiff
+*.bmp
+*.heic
+*.mov
+*.mp4
+*.JPG
+*.JPEG
+*.PNG
+*.HEIC
+*.MOV
+*.MP4
